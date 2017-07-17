@@ -59,7 +59,7 @@ A conformance checker must check for the first two. A simple DTD-based validator
 
 O HTML5-onlyContent é só uma especificação de filtragem e acomodação dos conteúdos. A seguir algumas demandas que não cabem aqui, seriam tema de definições de estilo (ou DTDs) mais específicas:
 
-* não usar tag SVG fora de figure.
+* não usar tag SVG fora de figure. ... SVG só pode vir dentro de https://www.w3.org/TR/html5/grouping-content.html#the-figure-element
 
 * usar CSS apenas em documentos finais ... O que todavia pode demandar acréscimo de atributos, divs e spans na estrutura, para acomodação do css-break de diagramação na folha oficial... A folha oficial (ex. A4) é uma referência para documentos oficiais, não é de uso obrigatório.
 
@@ -93,4 +93,24 @@ A nice thing about RDFa is that you can attach the properties to the document te
    <h1 property="dc:title">Fish of the World</h1>
    <p>by <span property="dc:creator">John Smith</span></p>
 ```
+
+-----
+
+### Palpable e Flow content
+
+This specification describes the conformance criteria for user agents (relevant to implementors) and documents (relevant to authors and authoring tool implementors).
+
+All are "palpable" elements, https://www.w3.org/TR/html5/dom.html#palpable-content-0
+
+The template element is used to declare fragments of HTML that can be cloned and inserted in the document by script.
+
+...
+
+1. Conformance with https://www.w3.org/TR/html5/infrastructure.html#common-microsyntaxes
+
+2. Conformance with https://www.w3.org/TR/html5/dom.html#elements <br/> "Authors must not use elements, attributes, or attribute values for purposes other than their appropriate intended semantic purpose, as doing so prevents software from correctly processing the page".
+
+3. Ver "3.2.4.1 Kinds of content", <br/>   "3.2.4.1.2 Flow content" https://www.w3.org/TR/html5/dom.html#flow-content-1 dentro tem subconjuntos "Sectioning content", "heading"
+
+
 
