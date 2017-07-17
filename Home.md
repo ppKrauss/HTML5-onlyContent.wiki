@@ -10,3 +10,28 @@ Lembretes:
 
 
 * ...
+
+
+---
+
+Tags selected from [xhtml-print], 
+
+> The XHTML-Print document type is defined as a set of XHTML modules. All XHTML modules are defined in the Modularization of XHTML specification [XHTMLMOD].
+
+* Structure Module: `body`, `head`, `html`, `title`.
+
+* Text Module: `abbr`, `acronym`, `address`, `blockquote`, `br`, `cite`, `code`, `dfn`, `div`, `em`, `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `kbd`, `p`, `pre`, `q`, `samp`, `span`, `strong`, `var`.
+
+* Hypertext Module:  `a`
+
+* List Module: `dl`, `dt`, `dd`, `ol`, `ul`, `li`.
+
+* Text Extension Module - Presentation: `b`, `big`, `hr`, `i`, `small`, `sub`, `sup`, `tt`
+
+* Basic Tables Module: `caption`, `table`, `td`, `th`, `tr`
+
+* Image Module: `img`
+
+* Metainformation Module: `meta`
+
+* Base Module: `base`
