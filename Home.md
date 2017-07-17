@@ -35,3 +35,62 @@ Tags selected from [xhtml-print],
 * Metainformation Module: `meta`
 
 * Base Module: `base`
+
+## HTML5 
+
+Ver  https://www.w3.org/TR/html5/infrastructure.html#conformance-classes
+
+Authoring tools and markup generators must generate conforming documents. Conformance criteria that apply to authors also apply to authoring tools, where appropriate.
+
+MUST be a conforming documents https://www.w3.org/TR/html5/infrastructure.html#conforming-documents
+as defined "2.2.1 Conformance classes".
+
+Conformance checkers
+
+To put it another way, there are three types of conformance criteria:
+
+1. Criteria that can be expressed in a DTD.
+2. Criteria that cannot be expressed by a DTD, but can still be checked by a machine.
+3. Criteria that can only be checked by a human.
+
+A conformance checker must check for the first two. A simple DTD-based validator only checks for the first class of errors and is therefore not a conforming conformance checker according to this specification.
+
+## Estilos em outra norma
+
+O HTML5-onlyContent é só uma especificação de filtragem e acomodação dos conteúdos. A seguir algumas demandas que não cabem aqui, seriam tema de definições de estilo (ou DTDs) mais específicas:
+
+* não usar tag SVG fora de figure.
+
+* usar CSS apenas em documentos finais ... O que todavia pode demandar acréscimo de atributos, divs e spans na estrutura, para acomodação do css-break de diagramação na folha oficial... A folha oficial (ex. A4) é uma referência para documentos oficiais, não é de uso obrigatório.
+
+* ...
+
+### Metadados
+
+Apesar do https://www.w3.org/TR/html-rdfa/
+
+
+Ou usar quando possível 
+```html
+<head profile="http://dublincore.org/documents/dcq-html/">
+   <title>John Smith's Fish of the World</title>
+   <meta name="DC.title" content="Fish of the World"/>
+   <meta name="DC.creator" content="John Smith"/>
+</head>
+```
+
+Mas é preferível dizer
+
+A nice thing about RDFa is that you can attach the properties to the document text instead:
+
+```html
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:dc="http://purl.org/dc/elements/1.1/">
+<head>
+   <title>John Smith's Fish of the World</title>
+</head>
+<body>
+   <h1 property="dc:title">Fish of the World</h1>
+   <p>by <span property="dc:creator">John Smith</span></p>
+```
+
